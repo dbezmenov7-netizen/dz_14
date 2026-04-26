@@ -1,0 +1,15 @@
+# Секретные ключи и токены
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Результирующий файл (генерируется скриптом)
+clean_result.xlsx
